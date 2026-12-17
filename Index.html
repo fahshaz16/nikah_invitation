@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nikkah Invitation · Shazna &amp; Ashfak Deen</title>
+<meta name="claude:search" content="A simple digital Nikkah dinner invitation on warm tan textured paper with slate lettering, a handwritten script for the names of Shazna and Ashfak Deen, and hand-drawn leaf branches in the corners. Shows the date, time and venue. Also called an e-invite or online wedding card.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500&family=Mrs+Saint+Delafield&family=Amiri&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#dcc089;--paper2:#d6b97e;--ink:#575b66;--leaf:#23262b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#dcc089;--paper2:#d6b97e;--ink:#575b66;--leaf:#23262b}}
+:root[data-theme="dark"]{--paper:#dcc089;--paper2:#d6b97e;--ink:#575b66;--leaf:#23262b}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:#bfa46b;display:flex;justify-content:center;font-family:Alegreya,Georgia,serif;color:var(--ink)}
+.card{position:relative;width:100%;max-width:520px;min-height:100vh;overflow:hidden;text-align:center;padding:60px 26px 56px;
+background:radial-gradient(ellipse at 20% 30%,var(--paper2) 0,transparent 55%),radial-gradient(ellipse at 80% 75%,var(--paper2) 0,transparent 50%),var(--paper)}
+.card>*{position:relative;z-index:1}
+.leaf{position:absolute;z-index:0;pointer-events:none;fill:none;stroke:var(--leaf);stroke-width:1.6;stroke-linecap:round}
+.tr{top:0;right:-6px;width:30%;max-width:150px}
+.bl{bottom:0;left:-4px;width:26%;max-width:130px}
+.ar{font-family:Amiri,"Noto Naskh Arabic",serif;font-size:1.55rem;margin:0 0 34px}
+.sp{letter-spacing:.2em;text-transform:uppercase;margin:0}
+.fam{font-size:.95rem}
+.fam-n{font-size:1.25rem;letter-spacing:.17em;margin:10px 0 40px;font-weight:500}
+.req{font-size:.72rem;letter-spacing:.24em;line-height:1.7;margin-bottom:22px}
+.names{font-family:"Mrs Saint Delafield","Snell Roundhand",cursive;font-size:clamp(3.6rem,17vw,5.2rem);line-height:.95;margin:0}
+.amp{font-family:"Mrs Saint Delafield",cursive;font-size:2.6rem;line-height:1;margin:0}
+.ev{margin-top:30px;font-size:1.55rem;letter-spacing:.22em}
+.day{font-size:1rem;letter-spacing:.28em;margin-top:10px}
+.date{font-size:2.3rem;letter-spacing:.2em;margin-top:6px}
+.time{font-size:.95rem;letter-spacing:.24em;margin-top:2px}
+.venue{font-size:1.05rem;letter-spacing:.04em;margin-top:30px}
+.end{font-size:.68rem;letter-spacing:.3em;margin-top:44px}
+
+body.lock{overflow:hidden}
+.cover{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;background:radial-gradient(ellipse at 50% 40%,var(--paper2) 0,transparent 60%),var(--paper);transition:transform 1.2s cubic-bezier(.77,0,.18,1),opacity 1.2s}
+.cover.open{transform:translateY(-100%);opacity:.4;pointer-events:none}
+.cover .leaf{position:absolute}
+.cover>*:not(.leaf){position:relative;z-index:1}
+.seal{width:92px;height:92px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;font-family:"Mrs Saint Delafield",cursive;font-size:2.6rem;margin:18px 0;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(87,91,102,.35)}50%{transform:scale(1.06);box-shadow:0 0 0 16px rgba(87,91,102,0)}}
+.btn{font:inherit;color:var(--ink);background:transparent;border:1.5px solid var(--ink);padding:12px 26px;letter-spacing:.24em;text-transform:uppercase;font-size:.8rem;cursor:pointer;text-decoration:none;display:inline-block;transition:background .3s,color .3s}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.sway{transform-origin:top center;animation:sway 6s ease-in-out infinite}
+.bl.sway{transform-origin:bottom center}
+@keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2.5deg)}}
+.rv{opacity:0;transform:translateY(26px);transition:opacity 1s ease,transform 1s ease}
+.rv.in{opacity:1;transform:none}
+.sec{margin-top:56px}
+.cd{display:flex;gap:8px;justify-content:center;margin-top:16px}
+.cd div{flex:1;max-width:84px;border:1px solid var(--ink);padding:12px 2px}
+.cd b{display:block;font-size:1.7rem;font-weight:500}
+.cd span{font-size:.58rem;letter-spacing:.2em;text-transform:uppercase}
+.h{font-size:1.05rem;letter-spacing:.3em;text-transform:uppercase;margin:0 0 6px}
+.dua-ar{font-family:Amiri,serif;font-size:1.6rem;line-height:2;margin:14px 0 6px}
+.tr-t{font-style:italic;font-size:.95rem;line-height:1.6;margin:8px 0}
+.btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.petals{position:fixed;inset:0;z-index:5;pointer-events:none;overflow:hidden}
+.petals i{position:absolute;top:-30px;width:10px;height:14px;border-radius:70% 0 70% 0;background:rgba(255,250,240,.85);animation:fall linear infinite}
+@keyframes fall{to{transform:translate(var(--dx),110vh) rotate(540deg)}}
+.name1,.name2{opacity:0}
+.show .name1{animation:wr 1.4s .2s forwards}.show .name2{animation:wr 1.4s .9s forwards}
+@keyframes wr{from{opacity:0;letter-spacing:.25em;filter:blur(6px)}to{opacity:1;letter-spacing:0;filter:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.name1,.name2{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="cover" id="cover">
+  <svg class="leaf tr sway" viewBox="0 0 120 300" aria-hidden="true"><use href="#branch"/></svg>
+  <svg class="leaf bl sway" viewBox="0 0 120 300" aria-hidden="true"><use href="#branch" transform="rotate(180 60 150)"/></svg>
+  <p class="ar" style="margin-bottom:14px">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+  <p class="sp req">You are invited to the Nikkah of</p>
+  <p class="names" style="font-size:clamp(3rem,15vw,4.4rem)">Shazna &amp; Ashfak</p>
+  <div class="seal">S&amp;A</div>
+  <button class="btn" id="openBtn" type="button">Open Invitation</button>
+</div>
+<div class="petals" id="petals" aria-hidden="true"></div>
+<main class="card" id="card">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+    <path id="lf" d="M0 0C9-11 24-11 34 0C24 11 9 11 0 0Z"/>
+    <g id="branch">
+      <path d="M60 0C72 70 48 130 62 200C68 240 58 275 60 300"/>
+      <use href="#lf" transform="translate(63 40) rotate(-35)"/><use href="#lf" transform="translate(66 70) rotate(150)"/>
+      <use href="#lf" transform="translate(60 100) rotate(-20)"/><use href="#lf" transform="translate(55 130) rotate(160)"/>
+      <use href="#lf" transform="translate(58 160) rotate(-45)"/><use href="#lf" transform="translate(62 190) rotate(135)"/>
+      <use href="#lf" transform="translate(64 220) rotate(-25)"/><use href="#lf" transform="translate(60 250) rotate(155)"/>
+    </g>
+  </defs></svg>
+  <svg class="leaf tr sway" viewBox="0 0 120 300" aria-hidden="true"><use href="#branch"/></svg>
+  <svg class="leaf bl sway" viewBox="0 0 120 300" aria-hidden="true"><use href="#branch" transform="rotate(180 60 150)"/></svg>
+
+  <p class="ar rv">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+  <p class="rv sp fam">Families of</p>
+  <p class="rv sp fam-n">Mr &amp; Mrs Mohamed Thasim</p>
+  <p class="rv sp req">Request to honor of your presence at the<br>Nikkah of their children</p>
+  <p class="names name1">Shazna</p>
+  <p class="amp">&amp;</p>
+  <p class="names name2">Ashfak Deen</p>
+  <p class="rv sp ev">Nikkah Dinner</p>
+  <p class="rv sp day">Wednesday</p>
+  <p class="rv sp date">23/12</p>
+  <p class="rv sp time">At 8.00 PM</p>
+  <p class="rv sp venue"><a href="https://www.google.com/maps/search/?api=1&amp;query=Nadha+Garden+Reception+Hall" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">At Nadha Garden Reception Hall</a></p>
+  <p class="rv sp end">We look forward to celebrating with you</p>
+
+  <section class="sec rv">
+    <p class="h">Counting Down</p>
+    <p class="sp req" style="margin:0">to the Nikkah</p>
+    <div class="cd"><div><b id="d">–</b><span>Days</span></div><div><b id="h">–</b><span>Hours</span></div><div><b id="m">–</b><span>Mins</span></div><div><b id="s">–</b><span>Secs</span></div></div>
+    <div class="btns"><a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Nikkah+of+Shazna+%26+Ashfak+Deen&amp;dates=20261223T143000Z/20261223T173000Z&amp;location=Nadha+Garden+Reception+Hall">Add to Calendar</a></div>
+  </section>
+  <section class="sec rv">
+    <p class="h">A Wedding Dua</p>
+    <p class="dua-ar">بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
+    <p class="tr-t">Barakallahu laka wa baraka ʿalayka wa jamaʿa baynakuma fi khayr</p>
+    <p class="tr-t">May Allah bless you, shower His blessings upon you, and bring you both together in goodness.</p>
+  </section>
+  <section class="sec rv">
+    <p class="h">Location</p>
+    <p class="sp venue" style="margin-top:6px">Nadha Garden Reception Hall</p>
+    <div class="btns">
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Nadha+Garden+Reception+Hall">Get Directions</a>
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Nadha+Garden+Reception+Hall">Open in Maps</a>
+    </div>
+  </section>
+  <section class="sec rv">
+    <div class="btns"><a class="btn" id="wa" target="_blank" rel="noopener" href="#">Share on WhatsApp</a></div>
+    <p class="ar" style="margin:26px 0 0">جَزَاكُمُ اللَّهُ خَيْرًا</p>
+  </section>
+</main>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  var cover=$("cover"),card=$("card"),pet=$("petals");
+  document.body.classList.add("lock");
+  function z(n){return n<10?"0"+n:""+n}
+  var t=new Date("2026-12-23T20:00:00+05:30").getTime();
+  function tick(){var l=Math.max(0,t-Date.now());
+    $("d").textContent=Math.floor(l/864e5);$("h").textContent=z(Math.floor(l%864e5/36e5));
+    $("m").textContent=z(Math.floor(l%36e5/6e4));$("s").textContent=z(Math.floor(l%6e4/1e3));}
+  tick();setInterval(tick,1000);
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.15});
+  document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});
+  for(var i=0;i<16;i++){var p=document.createElement("i");
+    p.style.left=Math.random()*100+"%";p.style.setProperty("--dx",(Math.random()*120-60)+"px");
+    p.style.animationDuration=(7+Math.random()*7)+"s";p.style.animationDelay=(Math.random()*8)+"s";
+    p.style.opacity=.5+Math.random()*.5;pet.appendChild(p)}
+  pet.style.display="none";
+  $("openBtn").addEventListener("click",function(){
+    cover.classList.add("open");document.body.classList.remove("lock");
+    card.classList.add("show");pet.style.display="block";window.scrollTo(0,0);
+    setTimeout(function(){cover.style.display="none"},1300);
+  });
+  var msg="بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\nYou are warmly invited to the Nikkah of Shazna & Ashfak Deen\nWednesday, 23rd December 2026 at 8.00 PM\nNadha Garden Reception Hall\n"+location.href.split("#")[0];
+  $("wa").href="https://wa.me/?text="+encodeURIComponent(msg);
+})();
+</script>
+</body>
+</html>
